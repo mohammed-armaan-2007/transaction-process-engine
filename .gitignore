@@ -1,0 +1,19 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+go-transaction-engine
+transaction-engine
+
+# Test binary and coverage files
+*.test
+*.out
+coverage.txt
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
